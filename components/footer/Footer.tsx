@@ -68,7 +68,7 @@ const Footer = async () => {
   ];
 
   const companyLinks: NavItem[] = [
-    { label: "Bootcamp 2026", href: localizedBootcampHref(lang) },
+    { label: "Bootcamp", href: localizedBootcampHref(lang) },
     { label: "FAQs", href: localizedSectionHref(lang, "FAQ") },
     {
       label: "Instagram",

@@ -10,6 +10,8 @@ function localeFromPath(pathname: string): string {
   if (segment && locales.includes(segment) && segment !== "") {
     return normalizeLocale(segment);
   }
+  // The bootcamp page has no prefix in its default language, Albanian.
+  if (segment === "bootcamp") return "sq";
   return defaultLocale;
 }
 

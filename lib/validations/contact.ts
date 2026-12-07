@@ -58,19 +58,37 @@ export function createHomeContactSchema(messages = defaultValidationMessages) {
   });
 }
 
+export type BootcampEnrollMessages = {
+  required: string;
+  emailInvalid: string;
+  phoneInvalid: string;
+};
+
+const defaultBootcampMessages: BootcampEnrollMessages = {
+  required: "This field is required.",
+  emailInvalid: defaultValidationMessages.emailInvalid,
+  phoneInvalid: defaultValidationMessages.phoneInvalid,
+};
+
+/** Bootcamp enrollment: first name, last name, email and phone, all required. */
 export function createBootcampContactSchema(
-  messages = defaultValidationMessages
+  messages: BootcampEnrollMessages = defaultBootcampMessages
 ) {
   return z.object({
     type: z.literal("bootcamp"),
-    ...baseFields(messages),
-    phone: requiredPhoneSchema(messages),
-    experience: z
+    name: z.string().trim().min(1, messages.required).max(100),
+    surname: z.string().trim().min(1, messages.required).max(100),
+    email: z.string().trim().min(1, messages.required).email(messages.emailInvalid),
+    phone: z
       .string()
       .trim()
-      .max(500, messages.experienceMax)
+      .min(1, messages.required)
+      .refine((val) => isValidPhoneNumber(val), { message: messages.phoneInvalid }),
+    website: z
+      .string()
       .optional()
-      .or(z.literal("")),
+      .refine((val) => !val?.trim(), defaultValidationMessages.invalidSubmission),
+    source: z.string().optional(),
   });
 }
 
@@ -93,7 +111,7 @@ export function createInquirySchema(messages = defaultValidationMessages) {
 export function createContactApiSchema(messages = defaultValidationMessages) {
   return z.discriminatedUnion("type", [
     createHomeContactSchema(messages),
-    createBootcampContactSchema(messages),
+    createBootcampContactSchema(),
     createInquirySchema(messages),
   ]);
 }

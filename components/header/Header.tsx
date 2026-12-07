@@ -1,11 +1,12 @@
 "use client";
 
-import BootcampNavLink from "@/components/header/BootcampNavLink";
 import HeaderLinks from "@/components/header/HeaderLinks";
 import { LangSwitcher } from "@/components/header/LangSwitcher";
 import { ThemedButton } from "@/components/ThemedButton";
 import { ALL_FEATURES } from "@/config/feature";
+import { CURRENT_BOOTCAMP_YEAR } from "@/config/bootcamps";
 import { features } from "@/config/features";
+import { bootcampNavHref } from "@/config/seo";
 import { localizedSectionHref } from "@/lib/footer-paths";
 import { cn } from "@/lib/utils";
 import { ArrowRight, ChevronDown, MenuIcon, X } from "lucide-react";
@@ -44,6 +45,11 @@ const SERVICE_GROUPS = [
 function homeHref(lang: string | string[] | undefined, section: string) {
   const segment = Array.isArray(lang) ? lang[0] : lang;
   return localizedSectionHref(segment || "en", section);
+}
+
+function bootcampHref(lang: string | string[] | undefined) {
+  const segment = Array.isArray(lang) ? lang[0] : lang;
+  return bootcampNavHref(segment, CURRENT_BOOTCAMP_YEAR);
 }
 
 const Header = () => {
@@ -175,6 +181,12 @@ const Header = () => {
               {link.label}
             </Link>
           ))}
+          <Link
+            href={bootcampHref(lang)}
+            className="cursor-pointer rounded-md px-3.5 py-4 text-[16px] font-semibold tracking-[-0.01em] text-[#171717] transition-colors hover:text-[#a1a1a1] dark:text-zinc-100"
+          >
+            Bootcamp
+          </Link>
         </div>
 
         <div className="col-start-3 flex items-center justify-self-end gap-3">
@@ -279,11 +291,13 @@ const Header = () => {
                 </li>
               ))}
               <li>
-                <BootcampNavLink
-                  lang={lang}
-                  onNavigate={() => setIsMenuOpen(false)}
-                  className="px-3 py-2"
-                />
+                <Link
+                  href={bootcampHref(lang)}
+                  className="block rounded-2xl px-3 py-3.5 text-[22px] font-semibold tracking-[-0.025em] text-zinc-950 dark:text-zinc-50"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Bootcamp
+                </Link>
               </li>
             </ul>
             <div className="mt-6 flex items-center gap-0.5 border-t border-zinc-100 px-2 pt-4 dark:border-white/10">

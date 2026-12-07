@@ -128,7 +128,7 @@ export function buildBootcampLanguageAlternates(
   year: string
 ): Record<string, string> {
   const languages: Record<string, string> = {
-    "x-default": bootcampPath("en", year),
+    "x-default": bootcampPath("sq", year),
   };
 
   for (const locale of localesDisplayOrder) {
@@ -158,7 +158,7 @@ export function buildBootcampMetadata(
       "React",
       "Express",
       "PostgreSQL",
-      "paid internship",
+      "web development bootcamp",
       ...seo.keywords.slice(0, 6),
     ],
     authors: siteConfig.authors,

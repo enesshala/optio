@@ -135,35 +135,6 @@
   "CTAButton": {
     "title": "ابدأ مشروعك"
   },
-  "BootcampApply": {
-    "orInstagram": "أو راسلنا على Instagram",
-    "form": {
-      "nameLabel": "الاسم",
-      "namePlaceholder": "اسمك",
-      "emailLabel": "البريد الإلكتروني",
-      "emailPlaceholder": "you@email.com",
-      "phoneLabel": "الهاتف",
-      "phonePlaceholder": "رقم هاتفك",
-      "experienceLabel": "الخلفية (اختياري)",
-      "experiencePlaceholder": "طالب، تغيير مسار مهني، مطور مبتدئ…",
-      "messageLabel": "لماذا تريد الانضمام؟",
-      "messagePlaceholder": "أخبرنا من أنت وأهدافك ولماذا يناسبك OPTIO Bootcamp 2026…",
-      "submit": "إرسال الطلب",
-      "submitting": "جارٍ الإرسال…",
-      "success": "تم إرسال الطلب — سنتابع معك قريبًا.",
-      "successShort": "تم إرسال الطلب!",
-      "error": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
-      "errors": {
-        "nameMin": "يرجى إدخال حرفين على الأقل.",
-        "emailInvalid": "يرجى إدخال عنوان بريد إلكتروني صالح.",
-        "phoneRequired": "يرجى إدخال رقم هاتفك.",
-        "phoneInvalid": "يرجى إدخال رقم هاتف صالح.",
-        "messageMin": "يجب أن تحتوي الرسالة على 10 أحرف على الأقل.",
-        "messageMax": "الرسالة طويلة جدًا (الحد الأقصى 2000 حرف).",
-        "experienceMax": "الخلفية طويلة جدًا (الحد الأقصى 500 حرف)."
-      }
-    }
-  },
   "Inquiry": {
     "title": "ابدأ استفسار مشروع",
     "description": "ثلاث خطوات سريعة — ثم نتولى الباقي.",

@@ -1,13 +1,11 @@
 "use client";
 
-import { BootcampSendButton } from "@/components/forms/BootcampSendButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { PhoneInput } from "@/components/ui/phone-input";
 import { Textarea } from "@/components/ui/textarea";
 import {
-  createBootcampContactSchema,
   createHomeContactSchema,
   type ContactValidationMessages,
 } from "@/lib/validations/contact";
@@ -42,14 +40,13 @@ export type ContactFormLocale = {
 };
 
 type ContactFormProps = {
-  variant: "home" | "bootcamp";
+  variant: "home";
   locale: ContactFormLocale;
   source?: string;
   className?: string;
 };
 
 type HomeValues = z.infer<ReturnType<typeof createHomeContactSchema>>;
-type BootcampValues = z.infer<ReturnType<typeof createBootcampContactSchema>>;
 
 const inputClass =
   "h-11 rounded-xl border-zinc-300 bg-white text-zinc-900 placeholder:text-zinc-400 focus-visible:ring-emerald-500/20 dark:border-white/10 dark:bg-zinc-950/80 dark:text-zinc-100 dark:placeholder:text-zinc-500";
@@ -96,36 +93,21 @@ function ContactFormInner({
   const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
 
   const messages = useMemo(() => validationMessages(locale), [locale]);
-  const schema =
-    variant === "home"
-      ? createHomeContactSchema(messages)
-      : createBootcampContactSchema(messages);
+  const schema = createHomeContactSchema(messages);
 
-  const form = useForm<HomeValues | BootcampValues>({
+  const form = useForm<HomeValues>({
     resolver: zodResolver(schema),
     mode: "onTouched",
-    defaultValues:
-      variant === "home"
-        ? {
-            type: "home",
-            name: "",
-            email: "",
-            phone: "",
-            message: "",
-            website: "",
-            package: "",
-            source: "",
-          }
-        : {
-            type: "bootcamp",
-            name: "",
-            email: "",
-            phone: "",
-            experience: "",
-            message: "",
-            website: "",
-            source: "",
-          },
+    defaultValues: {
+      type: "home",
+      name: "",
+      email: "",
+      phone: "",
+      message: "",
+      website: "",
+      package: "",
+      source: "",
+    },
   });
 
   const {
@@ -159,7 +141,7 @@ function ContactFormInner({
     router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
   }
 
-  async function onSubmit(values: HomeValues | BootcampValues) {
+  async function onSubmit(values: HomeValues) {
     if (sent) return;
 
     try {
@@ -171,10 +153,6 @@ function ContactFormInner({
           phone: values.phone || undefined,
           package:
             variant === "home" && selectedPackage ? selectedPackage : undefined,
-          experience:
-            variant === "bootcamp" && "experience" in values
-              ? values.experience || undefined
-              : undefined,
           source: source || window.location.pathname,
         }),
       });
@@ -267,12 +245,7 @@ function ContactFormInner({
           </div>
         </div>
 
-        <div
-          className={cn(
-            "grid gap-4",
-            variant === "bootcamp" ? "sm:grid-cols-2" : "grid-cols-1"
-          )}
-        >
+        <div className="grid grid-cols-1 gap-4">
           <div className="flex flex-col gap-1.5">
             <Label htmlFor={`phone-${variant}`}>{locale.phoneLabel}</Label>
             <Controller
@@ -286,7 +259,6 @@ function ContactFormInner({
                   onChange={field.onChange}
                   onBlur={field.onBlur}
                   disabled={disabled}
-                  required={variant === "bootcamp"}
                   className={cn(errors.phone && "[&_input]:border-red-500")}
                 />
               )}
@@ -294,35 +266,13 @@ function ContactFormInner({
             <FieldError message={errors.phone?.message} />
           </div>
 
-          {variant === "bootcamp" && (
-            <div className="flex flex-col gap-1.5">
-              <Label htmlFor={`experience-${variant}`}>
-                {locale.experienceLabel}
-              </Label>
-              <Input
-                id={`experience-${variant}`}
-                placeholder={locale.experiencePlaceholder}
-                className={cn(
-                  inputClass,
-                  "experience" in errors &&
-                    errors.experience &&
-                    "border-red-500 focus-visible:ring-red-500/20"
-                )}
-                disabled={disabled}
-                {...register("experience")}
-              />
-              {"experience" in errors && (
-                <FieldError message={errors.experience?.message} />
-              )}
-            </div>
-          )}
         </div>
 
         <div className="flex flex-col gap-1.5">
           <Label htmlFor={`message-${variant}`}>{locale.messageLabel}</Label>
           <Textarea
             id={`message-${variant}`}
-            rows={variant === "bootcamp" ? 5 : 4}
+            rows={4}
             placeholder={locale.messagePlaceholder}
             disabled={disabled}
             className={cn(
@@ -335,32 +285,20 @@ function ContactFormInner({
           <FieldError message={errors.message?.message} />
         </div>
 
-        {variant === "bootcamp" ? (
-          <BootcampSendButton
-            disabled={disabled}
-            isSubmitting={isSubmitting}
-            sent={sent}
-            label={locale.submit}
-            submittingLabel={locale.submitting}
-            successLabel={locale.successShort ?? locale.success}
-            className="w-full sm:w-auto sm:self-start"
-          />
-        ) : (
-          <Button
-            type="submit"
-            disabled={disabled}
-            className="w-full bg-emerald-600 hover:bg-emerald-700 text-white sm:w-auto sm:self-start"
-          >
-            {isSubmitting ? (
-              <>
-                <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                {locale.submitting}
-              </>
-            ) : (
-              locale.submit
-            )}
-          </Button>
-        )}
+        <Button
+          type="submit"
+          disabled={disabled}
+          className="w-full bg-emerald-600 hover:bg-emerald-700 text-white sm:w-auto sm:self-start"
+        >
+          {isSubmitting ? (
+            <>
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+              {locale.submitting}
+            </>
+          ) : (
+            locale.submit
+          )}
+        </Button>
       </form>
     </>
   );

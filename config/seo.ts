@@ -153,11 +153,24 @@ export function collabPath(lang: string, slug: string): string {
   return `${base}/collab/${slug}`;
 }
 
-/** Locale-aware path for a bootcamp page, e.g. /bootcamp/2026 or /sq/bootcamp/2026 */
+/**
+ * Path for a bootcamp page. The bootcamp defaults to Albanian, so Albanian has
+ * no prefix (/bootcamp/2027) and every other language does (/en/bootcamp/2027).
+ */
+export const BOOTCAMP_PATH_DEFAULT_LOCALE = "sq";
+
 export function bootcampPath(lang: string, year: string): string {
-  const base = localePath(lang);
-  if (base === "/") return `/bootcamp/${year}`;
-  return `${base}/bootcamp/${year}`;
+  if (!lang || lang === BOOTCAMP_PATH_DEFAULT_LOCALE) return `/bootcamp/${year}`;
+  return `/${lang}/bootcamp/${year}`;
+}
+
+/**
+ * Bootcamp link from a page in `siteLang`: the site's default language (English)
+ * links to the default Albanian page, other languages to their own version.
+ */
+export function bootcampNavHref(siteLang: string | undefined, year: string): string {
+  if (!siteLang || siteLang === "en") return bootcampPath(BOOTCAMP_PATH_DEFAULT_LOCALE, year);
+  return bootcampPath(siteLang, year);
 }
 
 /** Locale-aware path for legal pages, e.g. /privacy or /sq/privacy */

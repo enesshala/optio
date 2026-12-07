@@ -137,35 +137,6 @@
   "CTAButton": {
     "title": "Fillo projektin tënd"
   },
-  "BootcampApply": {
-    "orInstagram": "Ose na shkruani në Instagram",
-    "form": {
-      "nameLabel": "Emri",
-      "namePlaceholder": "Emri juaj",
-      "emailLabel": "Email",
-      "emailPlaceholder": "ju@email.com",
-      "phoneLabel": "Telefoni",
-      "phonePlaceholder": "Numri juaj i telefonit",
-      "experienceLabel": "Përvoja (opsionale)",
-      "experiencePlaceholder": "Student, ndryshim karriere, junior dev…",
-      "messageLabel": "Pse dëshiron të aplikosh?",
-      "messagePlaceholder": "Na thuaj kush je, qëllimet e tua dhe pse OPTIO Bootcamp 2026 të përshtatet…",
-      "submit": "Dërgo aplikimin",
-      "submitting": "Duke dërguar…",
-      "success": "Aplikimi u dërgua — do të kthehemi së shpejti.",
-      "successShort": "Aplikimi u dërgua!",
-      "error": "Diçka shkoi keq. Ju lutemi provoni përsëri.",
-      "errors": {
-        "nameMin": "Shkruani të paktën 2 karaktere.",
-        "emailInvalid": "Shkruani një adresë email të vlefshme.",
-        "phoneRequired": "Shkruani numrin tuaj të telefonit.",
-        "phoneInvalid": "Shkruani një numër telefoni të vlefshëm.",
-        "messageMin": "Mesazhi duhet të ketë të paktën 10 karaktere.",
-        "messageMax": "Mesazhi është shumë i gjatë (max 2000 karaktere).",
-        "experienceMax": "Përvoja është shumë e gjatë (max 500 karaktere)."
-      }
-    }
-  },
   "Inquiry": {
     "title": "Fillo një kërkesë projekti",
     "description": "Tre hapa të shpejtë — pastaj vazhdojmë ne.",

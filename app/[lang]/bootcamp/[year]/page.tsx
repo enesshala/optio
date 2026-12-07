@@ -1,17 +1,19 @@
 import BootcampView from "@/components/bootcamp/BootcampView";
-import { getBootcamp, getBootcampYears } from "@/config/bootcamps";
 import {
-  contentLocales,
-  defaultLocale,
-  getDictionary,
-  normalizeLocale,
-} from "@/lib/i18n";
+  BOOTCAMP_DEFAULT_LOCALE,
+  getBootcamp,
+  getBootcampYears,
+} from "@/config/bootcamps";
+import { contentLocales, normalizeLocale } from "@/lib/i18n";
 import { buildBootcampMetadata } from "@/lib/seoMetadata";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 export async function generateStaticParams() {
-  const langs = contentLocales.filter((lang) => lang !== defaultLocale);
+  // Albanian is served without a prefix by app/bootcamp/[year].
+  const langs = contentLocales.filter(
+    (lang) => lang !== BOOTCAMP_DEFAULT_LOCALE,
+  );
   const years = getBootcampYears();
   return langs.flatMap((lang) => years.map((year) => ({ lang, year })));
 }
@@ -43,15 +45,5 @@ export default async function LangBootcampPage({
   const bootcamp = getBootcamp(year, langName);
   if (!bootcamp) notFound();
 
-  const dict = await getDictionary(langName);
-
-  return (
-    <BootcampView
-      bootcamp={bootcamp}
-      lang={langName}
-      ctaLocale={dict.CTAButton}
-      ctaSectionLocale={dict.CTA}
-      applyFormLocale={dict.BootcampApply}
-    />
-  );
+  return <BootcampView bootcamp={bootcamp} />;
 }

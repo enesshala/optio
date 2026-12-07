@@ -1,4 +1,5 @@
-import { bootcampPath } from "@/config/seo";
+import { CURRENT_BOOTCAMP_YEAR } from "@/config/bootcamps";
+import { bootcampNavHref } from "@/config/seo";
 import { defaultLocale } from "@/lib/i18n";
 
 /** Homepage section hash, locale-aware (e.g. /#Services, /sq/#Services). */
@@ -8,6 +9,6 @@ export function localizedSectionHref(lang: string, sectionId: string) {
   return `/${lang}/${hash}`;
 }
 
-export function localizedBootcampHref(lang: string, year = "2026") {
-  return bootcampPath(lang, year);
+export function localizedBootcampHref(lang: string, year = CURRENT_BOOTCAMP_YEAR) {
+  return bootcampNavHref(lang, year);
 }

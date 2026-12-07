@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/select";
 import { useParams, usePathname, useRouter } from "next/navigation";
 
+import { BOOTCAMP_DEFAULT_LOCALE } from "@/config/bootcamps";
 import {
   defaultLocale,
   localeNames,
@@ -19,9 +20,22 @@ export const LangSwitcher = () => {
   const pathname = usePathname();
   const router = useRouter();
 
-  const langName = (params.lang as string) || defaultLocale;
+  const pathLang = params.lang as string | undefined;
+  const pathWithoutLang = pathname
+    .split("/")
+    .filter((segment) => segment !== "" && segment !== pathLang);
+  // The bootcamp page shows Albanian when its URL has no language prefix.
+  const isBootcamp = pathWithoutLang[0] === "bootcamp";
+  const unprefixedLocale = isBootcamp ? BOOTCAMP_DEFAULT_LOCALE : defaultLocale;
+  const langName = pathLang || unprefixedLocale;
 
   const handleSwitchLanguage = (value: string) => {
+    if (isBootcamp) {
+      const rest = pathWithoutLang.join("/");
+      router.push(value === unprefixedLocale ? `/${rest}` : `/${value}/${rest}`);
+      return;
+    }
+
     const pathSegments = pathname
       .split("/")
       .filter((segment) => segment !== "");

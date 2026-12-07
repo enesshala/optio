@@ -70,7 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: new URL(path, SITE_URL).toString(),
         lastModified,
         changeFrequency: "monthly" as const,
-        priority: locale === defaultLocale ? 0.8 : 0.7,
+        priority: locale === "sq" ? 0.8 : 0.7,
         alternates: {
           languages,
         },

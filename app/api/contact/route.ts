@@ -58,19 +58,23 @@ export async function POST(request: Request) {
             budget: data.budget,
             source: data.source || undefined,
           }
-        : {
-            type: data.type,
-            name: data.name,
-            email: data.email,
-            message: data.message,
-            phone: data.phone || undefined,
-            package: data.package || undefined,
-            source: data.source || undefined,
-            experience:
-              data.type === "bootcamp"
-                ? data.experience || undefined
-                : undefined,
-          };
+        : data.type === "bootcamp"
+          ? {
+              type: "bootcamp",
+              name: `${data.name} ${data.surname}`,
+              email: data.email,
+              phone: data.phone,
+              source: data.source || undefined,
+            }
+          : {
+              type: "home",
+              name: data.name,
+              email: data.email,
+              message: data.message,
+              phone: data.phone || undefined,
+              package: data.package || undefined,
+              source: data.source || undefined,
+            };
 
     const { apiKey, fromEmail, toEmail } = getResendConfig();
     const resend = new Resend(apiKey);

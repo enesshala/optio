@@ -1,6 +1,9 @@
 import BootcampView from "@/components/bootcamp/BootcampView";
-import { getBootcamp, getBootcampYears } from "@/config/bootcamps";
-import { defaultLocale, getDictionary } from "@/lib/i18n";
+import {
+  BOOTCAMP_DEFAULT_LOCALE,
+  getBootcamp,
+  getBootcampYears,
+} from "@/config/bootcamps";
 import { buildBootcampMetadata } from "@/lib/seoMetadata";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -15,9 +18,9 @@ export async function generateMetadata({
   params: Promise<{ year: string }>;
 }): Promise<Metadata> {
   const { year } = await params;
-  const bootcamp = getBootcamp(year, defaultLocale);
+  const bootcamp = getBootcamp(year, BOOTCAMP_DEFAULT_LOCALE);
   if (!bootcamp) return {};
-  return buildBootcampMetadata(defaultLocale, bootcamp);
+  return buildBootcampMetadata(BOOTCAMP_DEFAULT_LOCALE, bootcamp);
 }
 
 export default async function BootcampPage({
@@ -26,18 +29,8 @@ export default async function BootcampPage({
   params: Promise<{ year: string }>;
 }) {
   const { year } = await params;
-  const bootcamp = getBootcamp(year, defaultLocale);
+  const bootcamp = getBootcamp(year, BOOTCAMP_DEFAULT_LOCALE);
   if (!bootcamp) notFound();
 
-  const dict = await getDictionary(defaultLocale);
-
-  return (
-    <BootcampView
-      bootcamp={bootcamp}
-      lang={defaultLocale}
-      ctaLocale={dict.CTAButton}
-      ctaSectionLocale={dict.CTA}
-      applyFormLocale={dict.BootcampApply}
-    />
-  );
+  return <BootcampView bootcamp={bootcamp} />;
 }

@@ -62,7 +62,7 @@ const baseSiteConfig = {
       : []),
     { url: "/#Services", name: "Services" },
     { url: "/#Pricing", name: "Packages" },
-    { url: "/bootcamp/2026", name: "Bootcamp" },
+    { url: "/bootcamp/2027", name: "Bootcamp" },
     { url: "/#FAQ", name: "FAQs" },
     { url: INSTAGRAM_URL, name: "Instagram" },
   ],

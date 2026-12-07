@@ -16,7 +16,7 @@ function row(label: string, value: string) {
 }
 
 function emailTitle(type: ContactEmailPayload["type"]) {
-  if (type === "bootcamp") return "New OPTIO Bootcamp 2026 application";
+  if (type === "bootcamp") return "New OPTIO Bootcamp 2027 enrollment";
   if (type === "inquiry") return "New OPTIO project inquiry (quick form)";
   return "New OPTIO project inquiry";
 }
@@ -54,7 +54,7 @@ export function buildContactEmailHtml(payload: ContactEmailPayload): string {
 
 export function buildContactSubject(payload: ContactEmailPayload): string {
   if (payload.type === "bootcamp") {
-    return `[OPTIO Bootcamp 2026] Application from ${payload.name}`;
+    return `[OPTIO Bootcamp 2027] Enrollment from ${payload.name}`;
   }
   if (payload.type === "inquiry") {
     return `[OPTIO] ${payload.service ?? "Project"} inquiry from ${payload.name}`;
