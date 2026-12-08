@@ -25,7 +25,7 @@ export type Bootcamp = {
   cohortLabel: string;
   title: string;
   summary: string;
-  facts: { label: string; value: string }[];
+  facts: { label: string; value: string; note?: string }[];
   enrollCta: string;
   programCta: string;
   programTitle: string;
@@ -44,11 +44,12 @@ const bootcampEn: Bootcamp = {
   cohortLabel: "Jan – 31 Mar 2027",
   title: "Full-stack web development bootcamp",
   summary:
-    "A three-month program, from January to 31 March 2027, where you learn to build a complete web application with React, Express, and PostgreSQL. Weekly sessions led by senior engineer Enes Shala, from the fundamentals to a finished, deployed project.",
+    "A three-month online program, from January to 31 March 2027, where you learn to build a complete web application with React, Express, and PostgreSQL. Weekly sessions led by senior engineer Enes Shala, from the fundamentals to a finished, deployed project.",
   facts: [
+    { label: "Format", value: "Online" },
     { label: "Duration", value: "3 months" },
     { label: "Starts", value: "January 2027" },
-    { label: "Price", value: "€300" },
+    { label: "Price", value: "€300", note: "Payable in up to 3 installments" },
   ],
   enrollCta: "Enroll now",
   programCta: "View the program",
@@ -148,7 +149,7 @@ const bootcampEn: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | €300, 3 Months",
   seoDescription:
-    "A three-month program, from January to 31 March 2027, where you learn to build a complete web application with React, Express, and PostgreSQL. Weekly sessions led by senior engineer Enes Shala, from the fundamentals to a finished, deployed project.",
+    "A three-month online program, from January to 31 March 2027, where you learn to build a complete web application with React, Express, and PostgreSQL. Weekly sessions led by senior engineer Enes Shala, from the fundamentals to a finished, deployed project.",
 };
 
 const bootcampSq: Bootcamp = {
@@ -157,11 +158,12 @@ const bootcampSq: Bootcamp = {
   cohortLabel: "Janar – 31 Mars 2027",
   title: "Bootcamp për zhvillim web full-stack",
   summary:
-    "Program tre-mujor, nga janari deri më 31 mars 2027, ku mëson të ndërtosh një aplikacion të plotë web me React, Express dhe PostgreSQL. Sesione javore me inxhinierin senior Enes Shala — nga bazat deri te një projekt i përfunduar dhe i publikuar.",
+    "Program online tre-mujor, nga janari deri më 31 mars 2027, ku mëson të ndërtosh një aplikacion të plotë web me React, Express dhe PostgreSQL. Sesione javore me inxhinierin senior Enes Shala — nga bazat deri te një projekt i përfunduar dhe i publikuar.",
   facts: [
+    { label: "Formati", value: "Online" },
     { label: "Kohëzgjatja", value: "3 muaj" },
     { label: "Fillon", value: "Janar 2027" },
-    { label: "Çmimi", value: "300 €" },
+    { label: "Çmimi", value: "300 €", note: "Pagesa deri në tre këste" },
   ],
   enrollCta: "Regjistrohu tani",
   programCta: "Shiko planprogramin",
@@ -261,7 +263,7 @@ const bootcampSq: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 Muaj",
   seoDescription:
-    "Program tre-mujor, nga janari deri më 31 mars 2027, ku mëson të ndërtosh një aplikacion të plotë web me React, Express dhe PostgreSQL. Sesione javore me inxhinierin senior Enes Shala — nga bazat deri te një projekt i përfunduar dhe i publikuar.",
+    "Program online tre-mujor, nga janari deri më 31 mars 2027, ku mëson të ndërtosh një aplikacion të plotë web me React, Express dhe PostgreSQL. Sesione javore me inxhinierin senior Enes Shala — nga bazat deri te një projekt i përfunduar dhe i publikuar.",
 };
 
 const bootcampDe: Bootcamp = {
@@ -270,11 +272,12 @@ const bootcampDe: Bootcamp = {
   cohortLabel: "Jan – 31. Mär 2027",
   title: "Full-Stack-Webentwicklung Bootcamp",
   summary:
-    "Ein dreimonatiges Programm von Januar bis 31. März 2027, in dem du lernst, eine komplette Webanwendung mit React, Express und PostgreSQL zu bauen. Wöchentliche Sessions mit Senior Engineer Enes Shala — von den Grundlagen bis zum fertigen, veröffentlichten Projekt.",
+    "Ein dreimonatiges Online-Programm von Januar bis 31. März 2027, in dem du lernst, eine komplette Webanwendung mit React, Express und PostgreSQL zu bauen. Wöchentliche Sessions mit Senior Engineer Enes Shala — von den Grundlagen bis zum fertigen, veröffentlichten Projekt.",
   facts: [
+    { label: "Format", value: "Online" },
     { label: "Dauer", value: "3 Monate" },
     { label: "Start", value: "Januar 2027" },
-    { label: "Preis", value: "300 €" },
+    { label: "Preis", value: "300 €", note: "Zahlbar in bis zu 3 Raten" },
   ],
   enrollCta: "Jetzt anmelden",
   programCta: "Lehrplan ansehen",
@@ -374,7 +377,7 @@ const bootcampDe: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 Monate",
   seoDescription:
-    "Ein dreimonatiges Programm von Januar bis 31. März 2027, in dem du lernst, eine komplette Webanwendung mit React, Express und PostgreSQL zu bauen. Wöchentliche Sessions mit Senior Engineer Enes Shala — von den Grundlagen bis zum fertigen, veröffentlichten Projekt.",
+    "Ein dreimonatiges Online-Programm von Januar bis 31. März 2027, in dem du lernst, eine komplette Webanwendung mit React, Express und PostgreSQL zu bauen. Wöchentliche Sessions mit Senior Engineer Enes Shala — von den Grundlagen bis zum fertigen, veröffentlichten Projekt.",
 };
 
 const bootcampFr: Bootcamp = {
@@ -383,11 +386,12 @@ const bootcampFr: Bootcamp = {
   cohortLabel: "Janv – 31 mars 2027",
   title: "Bootcamp de développement web full-stack",
   summary:
-    "Un programme de trois mois, de janvier au 31 mars 2027, pour apprendre à construire une application web complète avec React, Express et PostgreSQL. Des sessions hebdomadaires animées par l'ingénieur senior Enes Shala — des bases jusqu'à un projet terminé et déployé.",
+    "Un programme en ligne de trois mois, de janvier au 31 mars 2027, pour apprendre à construire une application web complète avec React, Express et PostgreSQL. Des sessions hebdomadaires animées par l'ingénieur senior Enes Shala — des bases jusqu'à un projet terminé et déployé.",
   facts: [
+    { label: "Format", value: "En ligne" },
     { label: "Durée", value: "3 mois" },
     { label: "Début", value: "Janvier 2027" },
-    { label: "Prix", value: "300 €" },
+    { label: "Prix", value: "300 €", note: "Payable en 3 versements maximum" },
   ],
   enrollCta: "S'inscrire",
   programCta: "Voir le programme",
@@ -487,7 +491,7 @@ const bootcampFr: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 mois",
   seoDescription:
-    "Un programme de trois mois, de janvier au 31 mars 2027, pour apprendre à construire une application web complète avec React, Express et PostgreSQL. Des sessions hebdomadaires animées par l'ingénieur senior Enes Shala — des bases jusqu'à un projet terminé et déployé.",
+    "Un programme en ligne de trois mois, de janvier au 31 mars 2027, pour apprendre à construire une application web complète avec React, Express et PostgreSQL. Des sessions hebdomadaires animées par l'ingénieur senior Enes Shala — des bases jusqu'à un projet terminé et déployé.",
 };
 
 const bootcampSv: Bootcamp = {
@@ -496,11 +500,12 @@ const bootcampSv: Bootcamp = {
   cohortLabel: "Jan – 31 mar 2027",
   title: "Bootcamp i full-stack-webbutveckling",
   summary:
-    "Ett tremånadersprogram, från januari till 31 mars 2027, där du lär dig bygga en komplett webbapplikation med React, Express och PostgreSQL. Veckovisa sessioner med senior engineer Enes Shala — från grunderna till ett färdigt, publicerat projekt.",
+    "Ett tremånaders onlineprogram, från januari till 31 mars 2027, där du lär dig bygga en komplett webbapplikation med React, Express och PostgreSQL. Veckovisa sessioner med senior engineer Enes Shala — från grunderna till ett färdigt, publicerat projekt.",
   facts: [
+    { label: "Format", value: "Online" },
     { label: "Längd", value: "3 månader" },
     { label: "Start", value: "Januari 2027" },
-    { label: "Pris", value: "300 €" },
+    { label: "Pris", value: "300 €", note: "Kan delas upp på upp till 3 delbetalningar" },
   ],
   enrollCta: "Anmäl dig nu",
   programCta: "Se kursplanen",
@@ -600,7 +605,7 @@ const bootcampSv: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 månader",
   seoDescription:
-    "Ett tremånadersprogram, från januari till 31 mars 2027, där du lär dig bygga en komplett webbapplikation med React, Express och PostgreSQL. Veckovisa sessioner med senior engineer Enes Shala — från grunderna till ett färdigt, publicerat projekt.",
+    "Ett tremånaders onlineprogram, från januari till 31 mars 2027, där du lär dig bygga en komplett webbapplikation med React, Express och PostgreSQL. Veckovisa sessioner med senior engineer Enes Shala — från grunderna till ett färdigt, publicerat projekt.",
 };
 
 const bootcampAr: Bootcamp = {
@@ -609,11 +614,12 @@ const bootcampAr: Bootcamp = {
   cohortLabel: "يناير – 31 مارس 2027",
   title: "معسكر تطوير الويب full-stack",
   summary:
-    "برنامج لمدة ثلاثة أشهر، من يناير حتى 31 مارس 2027، تتعلم فيه بناء تطبيق ويب متكامل باستخدام React وExpress وPostgreSQL. جلسات أسبوعية بإشراف المهندس الأول Enes Shala — من الأساسيات حتى مشروع مكتمل ومنشور.",
+    "برنامج عبر الإنترنت لمدة ثلاثة أشهر، من يناير حتى 31 مارس 2027، تتعلم فيه بناء تطبيق ويب متكامل باستخدام React وExpress وPostgreSQL. جلسات أسبوعية بإشراف المهندس الأول Enes Shala — من الأساسيات حتى مشروع مكتمل ومنشور.",
   facts: [
+    { label: "الصيغة", value: "عبر الإنترنت" },
     { label: "المدة", value: "3 أشهر" },
     { label: "البداية", value: "يناير 2027" },
-    { label: "السعر", value: "€300" },
+    { label: "السعر", value: "€300", note: "يمكن الدفع على 3 أقساط كحد أقصى" },
   ],
   enrollCta: "سجّل الآن",
   programCta: "عرض البرنامج",
@@ -713,7 +719,7 @@ const bootcampAr: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React وExpress وPostgreSQL | €300، 3 أشهر",
   seoDescription:
-    "برنامج لمدة ثلاثة أشهر، من يناير حتى 31 مارس 2027، تتعلم فيه بناء تطبيق ويب متكامل باستخدام React وExpress وPostgreSQL. جلسات أسبوعية بإشراف المهندس الأول Enes Shala — من الأساسيات حتى مشروع مكتمل ومنشور.",
+    "برنامج عبر الإنترنت لمدة ثلاثة أشهر، من يناير حتى 31 مارس 2027، تتعلم فيه بناء تطبيق ويب متكامل باستخدام React وExpress وPostgreSQL. جلسات أسبوعية بإشراف المهندس الأول Enes Shala — من الأساسيات حتى مشروع مكتمل ومنشور.",
 };
 
 const bootcampZh: Bootcamp = {
@@ -722,11 +728,12 @@ const bootcampZh: Bootcamp = {
   cohortLabel: "2027 年 1 月 – 3 月 31 日",
   title: "全栈 Web 开发训练营",
   summary:
-    "为期三个月的课程（2027 年 1 月至 3 月 31 日），学习使用 React、Express 和 PostgreSQL 构建完整的 Web 应用。由资深工程师 Enes Shala 每周授课——从基础到完成并上线的项目。",
+    "为期三个月的线上课程（2027 年 1 月至 3 月 31 日），学习使用 React、Express 和 PostgreSQL 构建完整的 Web 应用。由资深工程师 Enes Shala 每周授课——从基础到完成并上线的项目。",
   facts: [
+    { label: "形式", value: "线上" },
     { label: "时长", value: "3 个月" },
     { label: "开课", value: "2027 年 1 月" },
-    { label: "费用", value: "€300" },
+    { label: "费用", value: "€300", note: "可分最多 3 期付款" },
   ],
   enrollCta: "立即报名",
   programCta: "查看课程安排",
@@ -826,7 +833,7 @@ const bootcampZh: Bootcamp = {
   seoTitle:
     "OPTIO Bootcamp 2027 — React、Express 与 PostgreSQL | €300，3 个月",
   seoDescription:
-    "为期三个月的课程（2027 年 1 月至 3 月 31 日），学习使用 React、Express 和 PostgreSQL 构建完整的 Web 应用。由资深工程师 Enes Shala 每周授课——从基础到完成并上线的项目。",
+    "为期三个月的线上课程（2027 年 1 月至 3 月 31 日），学习使用 React、Express 和 PostgreSQL 构建完整的 Web 应用。由资深工程师 Enes Shala 每周授课——从基础到完成并上线的项目。",
 };
 
 const bootcampsByLocale: Record<string, Bootcamp> = {

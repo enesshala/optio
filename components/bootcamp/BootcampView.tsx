@@ -37,15 +37,23 @@ export default function BootcampView({ bootcamp }: { bootcamp: Bootcamp }) {
           {bootcamp.summary}
         </p>
 
-        <dl className="mt-10 grid grid-cols-3 divide-x divide-zinc-200 border-y border-zinc-200 dark:divide-white/10 dark:border-white/10">
+        <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden border-y border-zinc-200 bg-zinc-200 sm:grid-cols-4 dark:border-white/10 dark:bg-white/10">
           {bootcamp.facts.map((fact) => (
-            <div key={fact.label} className="px-4 py-5 first:ps-0">
+            <div
+              key={fact.label}
+              className="bg-[#fafafa] px-4 py-5 dark:bg-zinc-950"
+            >
               <dt className="text-sm text-zinc-500 dark:text-zinc-400">
                 {fact.label}
               </dt>
               <dd className="mt-1 text-lg font-semibold text-zinc-950 sm:text-xl dark:text-white">
                 {fact.value}
               </dd>
+              {fact.note ? (
+                <dd className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
+                  {fact.note}
+                </dd>
+              ) : null}
             </div>
           ))}
         </dl>
