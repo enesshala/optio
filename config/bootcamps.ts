@@ -49,7 +49,7 @@ const bootcampEn: Bootcamp = {
     { label: "Format", value: "Online" },
     { label: "Duration", value: "3 months" },
     { label: "Starts", value: "January 2027" },
-    { label: "Price", value: "€300", note: "Payable in up to 3 installments" },
+    { label: "Price", value: "€200", note: "Payable in up to 3 installments" },
   ],
   enrollCta: "Enroll now",
   programCta: "View the program",
@@ -147,7 +147,7 @@ const bootcampEn: Bootcamp = {
     phoneInvalid: "Please enter a valid phone number.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | €300, 3 Months",
+    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | €200, 3 Months",
   seoDescription:
     "A three-month online program, from January to 31 March 2027, where you learn to build a complete web application with React, Express, and PostgreSQL. Weekly sessions led by senior engineer Enes Shala, from the fundamentals to a finished, deployed project.",
 };
@@ -163,7 +163,7 @@ const bootcampSq: Bootcamp = {
     { label: "Formati", value: "Online" },
     { label: "Kohëzgjatja", value: "3 muaj" },
     { label: "Fillon", value: "Janar 2027" },
-    { label: "Çmimi", value: "300 €", note: "Pagesa deri në tre këste" },
+    { label: "Çmimi", value: "200 €", note: "Pagesa deri në tre këste" },
   ],
   enrollCta: "Regjistrohu tani",
   programCta: "Shiko planprogramin",
@@ -261,7 +261,7 @@ const bootcampSq: Bootcamp = {
     phoneInvalid: "Shkruani një numër telefoni të vlefshëm.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 Muaj",
+    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 200 €, 3 Muaj",
   seoDescription:
     "Program online tre-mujor, nga janari deri më 31 mars 2027, ku mëson të ndërtosh një aplikacion të plotë web me React, Express dhe PostgreSQL. Sesione javore me inxhinierin senior Enes Shala — nga bazat deri te një projekt i përfunduar dhe i publikuar.",
 };
@@ -277,7 +277,7 @@ const bootcampDe: Bootcamp = {
     { label: "Format", value: "Online" },
     { label: "Dauer", value: "3 Monate" },
     { label: "Start", value: "Januar 2027" },
-    { label: "Preis", value: "300 €", note: "Zahlbar in bis zu 3 Raten" },
+    { label: "Preis", value: "200 €", note: "Zahlbar in bis zu 3 Raten" },
   ],
   enrollCta: "Jetzt anmelden",
   programCta: "Lehrplan ansehen",
@@ -375,7 +375,7 @@ const bootcampDe: Bootcamp = {
     phoneInvalid: "Bitte gib eine gültige Telefonnummer ein.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 Monate",
+    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 200 €, 3 Monate",
   seoDescription:
     "Ein dreimonatiges Online-Programm von Januar bis 31. März 2027, in dem du lernst, eine komplette Webanwendung mit React, Express und PostgreSQL zu bauen. Wöchentliche Sessions mit Senior Engineer Enes Shala — von den Grundlagen bis zum fertigen, veröffentlichten Projekt.",
 };
@@ -391,7 +391,7 @@ const bootcampFr: Bootcamp = {
     { label: "Format", value: "En ligne" },
     { label: "Durée", value: "3 mois" },
     { label: "Début", value: "Janvier 2027" },
-    { label: "Prix", value: "300 €", note: "Payable en 3 versements maximum" },
+    { label: "Prix", value: "200 €", note: "Payable en 3 versements maximum" },
   ],
   enrollCta: "S'inscrire",
   programCta: "Voir le programme",
@@ -489,7 +489,7 @@ const bootcampFr: Bootcamp = {
     phoneInvalid: "Veuillez saisir un numéro de téléphone valide.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 mois",
+    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 200 €, 3 mois",
   seoDescription:
     "Un programme en ligne de trois mois, de janvier au 31 mars 2027, pour apprendre à construire une application web complète avec React, Express et PostgreSQL. Des sessions hebdomadaires animées par l'ingénieur senior Enes Shala — des bases jusqu'à un projet terminé et déployé.",
 };
@@ -505,7 +505,7 @@ const bootcampSv: Bootcamp = {
     { label: "Format", value: "Online" },
     { label: "Längd", value: "3 månader" },
     { label: "Start", value: "Januari 2027" },
-    { label: "Pris", value: "300 €", note: "Kan delas upp på upp till 3 delbetalningar" },
+    { label: "Pris", value: "200 €", note: "Kan delas upp på upp till 3 delbetalningar" },
   ],
   enrollCta: "Anmäl dig nu",
   programCta: "Se kursplanen",
@@ -603,7 +603,7 @@ const bootcampSv: Bootcamp = {
     phoneInvalid: "Ange ett giltigt telefonnummer.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 300 €, 3 månader",
+    "OPTIO Bootcamp 2027 — React, Express & PostgreSQL | 200 €, 3 månader",
   seoDescription:
     "Ett tremånaders onlineprogram, från januari till 31 mars 2027, där du lär dig bygga en komplett webbapplikation med React, Express och PostgreSQL. Veckovisa sessioner med senior engineer Enes Shala — från grunderna till ett färdigt, publicerat projekt.",
 };
@@ -619,7 +619,7 @@ const bootcampAr: Bootcamp = {
     { label: "الصيغة", value: "عبر الإنترنت" },
     { label: "المدة", value: "3 أشهر" },
     { label: "البداية", value: "يناير 2027" },
-    { label: "السعر", value: "€300", note: "يمكن الدفع على 3 أقساط كحد أقصى" },
+    { label: "السعر", value: "€200", note: "يمكن الدفع على 3 أقساط كحد أقصى" },
   ],
   enrollCta: "سجّل الآن",
   programCta: "عرض البرنامج",
@@ -717,7 +717,7 @@ const bootcampAr: Bootcamp = {
     phoneInvalid: "يرجى إدخال رقم هاتف صالح.",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React وExpress وPostgreSQL | €300، 3 أشهر",
+    "OPTIO Bootcamp 2027 — React وExpress وPostgreSQL | €200، 3 أشهر",
   seoDescription:
     "برنامج عبر الإنترنت لمدة ثلاثة أشهر، من يناير حتى 31 مارس 2027، تتعلم فيه بناء تطبيق ويب متكامل باستخدام React وExpress وPostgreSQL. جلسات أسبوعية بإشراف المهندس الأول Enes Shala — من الأساسيات حتى مشروع مكتمل ومنشور.",
 };
@@ -733,7 +733,7 @@ const bootcampZh: Bootcamp = {
     { label: "形式", value: "线上" },
     { label: "时长", value: "3 个月" },
     { label: "开课", value: "2027 年 1 月" },
-    { label: "费用", value: "€300", note: "可分最多 3 期付款" },
+    { label: "费用", value: "€200", note: "可分最多 3 期付款" },
   ],
   enrollCta: "立即报名",
   programCta: "查看课程安排",
@@ -831,7 +831,7 @@ const bootcampZh: Bootcamp = {
     phoneInvalid: "请输入有效的电话号码。",
   },
   seoTitle:
-    "OPTIO Bootcamp 2027 — React、Express 与 PostgreSQL | €300，3 个月",
+    "OPTIO Bootcamp 2027 — React、Express 与 PostgreSQL | €200，3 个月",
   seoDescription:
     "为期三个月的线上课程（2027 年 1 月至 3 月 31 日），学习使用 React、Express 和 PostgreSQL 构建完整的 Web 应用。由资深工程师 Enes Shala 每周授课——从基础到完成并上线的项目。",
 };
