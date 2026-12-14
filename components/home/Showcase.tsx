@@ -27,12 +27,12 @@ const Showcase = ({
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <p className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.14em] text-emerald-700 dark:text-emerald-400">
-          <span aria-hidden className="h-px w-7 bg-emerald-600 dark:bg-emerald-400" />
+          <span aria-hidden className="h-px w-7 bg-emerald-700 dark:bg-emerald-400" />
           {locale.eyebrow ?? "Selected work"}
         </p>
         <h2 className="mt-6 max-w-2xl text-[2.25rem] font-medium leading-[1.05] tracking-[-0.04em] text-balance text-zinc-950 sm:text-5xl lg:text-[3.5rem] dark:text-zinc-50">
           {locale.titlePrefix ?? "Own ideas."}{" "}
-          <span className="text-emerald-600 dark:text-emerald-400">
+          <span className="text-emerald-700 dark:text-emerald-400">
             {locale.titleAccent ?? "Real projects."}
           </span>
         </h2>

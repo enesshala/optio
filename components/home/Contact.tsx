@@ -38,7 +38,7 @@ const Contact = ({
           </ul>
           <h2 className="mt-8 text-[2.6rem] font-medium leading-[1] tracking-[-0.045em] text-balance text-zinc-500 sm:text-6xl lg:text-[4.75rem] dark:text-white/55">
             {locale.ctaTitlePrefix ?? "Let’s build"}{" "}
-            <span className="text-emerald-600 dark:text-emerald-300">
+            <span className="text-emerald-700 dark:text-emerald-300">
               {locale.ctaTitleAccent ?? "something big."}
             </span>
           </h2>
@@ -82,7 +82,7 @@ const Contact = ({
       >
         <div className="mx-auto max-w-2xl">
           <div className="mb-10 text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-600 dark:text-emerald-400">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700 dark:text-emerald-400">
               {locale.eyebrow}
             </p>
             <h2 className="mt-3 text-[2rem] font-medium tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">
@@ -99,7 +99,7 @@ const Contact = ({
                 "By sending this message, you agree to our"}{" "}
               <Link
                 href={privacyHref}
-                className="font-medium text-emerald-600 underline underline-offset-4 hover:text-emerald-700 dark:text-emerald-400"
+                className="font-medium text-emerald-700 underline underline-offset-4 hover:text-emerald-800 dark:text-emerald-400"
               >
                 {locale.privacyNoticeLink ?? "Privacy Policy"}
               </Link>
@@ -111,7 +111,7 @@ const Contact = ({
                 href={siteConfig.authors[0].url as string}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-emerald-600 underline underline-offset-4 hover:text-emerald-700 dark:text-emerald-400"
+                className="font-medium text-emerald-700 underline underline-offset-4 hover:text-emerald-800 dark:text-emerald-400"
               >
                 @optio.digital
               </Link>

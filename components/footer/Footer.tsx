@@ -85,7 +85,7 @@ const Footer = async () => {
             <FooterBrand />
             <h2 className="mt-10 text-[2.5rem] font-medium leading-[1] tracking-[-0.045em] text-zinc-950 sm:text-[3.5rem] dark:text-white">
               Good ideas.
-              <span className="mt-1 block text-balance text-zinc-400 dark:text-white/40">
+              <span className="mt-1 block text-balance text-zinc-500 dark:text-white/50">
                 Start with hello.
               </span>
             </h2>
@@ -110,7 +110,7 @@ const Footer = async () => {
                 <p>{LEGAL_CONTACT.location}</p>
                 <Link
                   href={`mailto:${LEGAL_CONTACT.email}`}
-                  className="w-fit cursor-pointer text-emerald-600 transition-colors hover:text-emerald-700 dark:text-emerald-400 dark:hover:text-emerald-300"
+                  className="w-fit cursor-pointer text-emerald-700 transition-colors hover:text-emerald-800 dark:text-emerald-400 dark:hover:text-emerald-300"
                 >
                   {LEGAL_CONTACT.email}
                 </Link>

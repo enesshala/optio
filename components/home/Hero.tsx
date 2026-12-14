@@ -88,7 +88,7 @@ const Hero = ({
             </span>
             <span
               aria-hidden
-              className="relative mt-1 block min-h-[1.05em] text-emerald-600 dark:text-emerald-400"
+              className="relative mt-1 block min-h-[1.05em] text-emerald-700 dark:text-emerald-400"
             >
               {reduceMotion ? (
                 keywords[0]
@@ -119,7 +119,7 @@ const Hero = ({
                 key={stat.label}
                 className="flex min-w-0 flex-col gap-3 sm:flex-row sm:items-center lg:flex-col lg:items-start xl:flex-row xl:items-center"
               >
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-b from-white to-emerald-50 text-emerald-600 shadow-[inset_0_1px_0_white,0_0_0_1px_rgb(9_9_11/0.07),0_4px_12px_-4px_rgb(16_185_129/0.35)] dark:from-zinc-900 dark:to-emerald-950/40 dark:text-emerald-400">
+                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-b from-white to-emerald-50 text-emerald-700 shadow-[inset_0_1px_0_white,0_0_0_1px_rgb(9_9_11/0.07),0_4px_12px_-4px_rgb(16_185_129/0.35)] dark:from-zinc-900 dark:to-emerald-950/40 dark:text-emerald-400">
                   <stat.icon className="size-5" />
                 </span>
                 <p className="flex min-w-0 flex-col gap-1">

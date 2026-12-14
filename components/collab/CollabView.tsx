@@ -34,7 +34,7 @@ function SectionHeading({
 
   return (
     <div ref={ref} className={className}>
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-emerald-600 dark:text-emerald-500">
+      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700 dark:text-emerald-500">
         {eyebrow}
       </p>
       <h2 className="!text-3xl text-white sm:!text-4xl">
@@ -132,7 +132,7 @@ export default function CollabView({
         <motion.div {...fadeUp}>
           <Link
             href={projectsHref}
-            className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-zinc-600 transition-colors hover:text-emerald-700 dark:text-zinc-400 dark:hover:text-emerald-400"
+            className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-zinc-600 transition-colors hover:text-emerald-800 dark:text-zinc-400 dark:hover:text-emerald-400"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to projects
@@ -144,7 +144,7 @@ export default function CollabView({
             <motion.p
               {...fadeUp}
               transition={{ ...fadeUp.transition, delay: 0.06 }}
-              className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-600 dark:text-emerald-500"
+              className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700 dark:text-emerald-500"
             >
               Collaboration
             </motion.p>
@@ -176,7 +176,7 @@ export default function CollabView({
                 href={collab.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800"
               >
                 Visit site
                 <ArrowUpRight className="h-4 w-4" />
@@ -337,7 +337,7 @@ export default function CollabView({
               }}
               className="flex items-start gap-3 border-b border-zinc-200 py-4 dark:border-white/10"
             >
-              <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-emerald-600 ring-4 ring-emerald-500/15 dark:bg-emerald-500 dark:ring-emerald-500/20" />
+              <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-emerald-700 ring-4 ring-emerald-500/15 dark:bg-emerald-500 dark:ring-emerald-500/20" />
               <span className="text-base text-zinc-700 sm:text-lg dark:text-zinc-300">
                 {item}
               </span>
@@ -356,7 +356,7 @@ export default function CollabView({
             aria-hidden
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_rgba(5,150,105,0.12),_transparent_55%)]"
           />
-          <p className="relative mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-emerald-600 dark:text-emerald-500">
+          <p className="relative mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700 dark:text-emerald-500">
             Outcome
           </p>
           <h2 className="relative !mb-5 !text-3xl text-emerald-950 sm:!text-4xl dark:text-white">

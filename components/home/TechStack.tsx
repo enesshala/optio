@@ -14,7 +14,7 @@ type TechStackLocale = {
 };
 
 const pillClass =
-  "whitespace-nowrap rounded-full bg-white px-4 py-2 text-[14px] font-medium text-zinc-700 shadow-[0_1px_2px_rgb(9_9_11/0.04)] ring-1 ring-zinc-950/[0.07] transition-colors hover:text-emerald-700 hover:ring-emerald-500/30 dark:bg-white/[0.04] dark:text-zinc-300 dark:shadow-none dark:ring-white/10 dark:hover:text-emerald-300 dark:hover:ring-emerald-400/30";
+  "whitespace-nowrap rounded-full bg-white px-4 py-2 text-[14px] font-medium text-zinc-700 shadow-[0_1px_2px_rgb(9_9_11/0.04)] ring-1 ring-zinc-950/[0.07] transition-colors hover:text-emerald-800 hover:ring-emerald-500/30 dark:bg-white/[0.04] dark:text-zinc-300 dark:shadow-none dark:ring-white/10 dark:hover:text-emerald-300 dark:hover:ring-emerald-400/30";
 
 function MarqueeRow({
   items,
@@ -77,7 +77,7 @@ const TechStack = ({ locale }: { locale?: TechStackLocale }) => {
           </p>
           <h2 className="mt-4 text-[2.25rem] font-medium leading-[1.05] tracking-[-0.04em] text-balance text-zinc-950 sm:text-5xl dark:text-zinc-50">
             {locale?.titlePrefix ?? "Built with the"}{" "}
-            <span className="text-emerald-600 dark:text-emerald-400">
+            <span className="text-emerald-700 dark:text-emerald-400">
               {locale?.titleAccent ?? "right tools"}
             </span>
           </h2>

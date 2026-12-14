@@ -25,12 +25,12 @@ const FAQ = ({
       <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
         <div>
           <p className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.14em] text-emerald-700 dark:text-emerald-400">
-            <span aria-hidden className="h-px w-7 bg-emerald-600" />
+            <span aria-hidden className="h-px w-7 bg-emerald-700" />
             FAQ
           </p>
           <h2 className="mt-6 text-[2.25rem] font-medium leading-[1.05] tracking-[-0.04em] text-balance text-zinc-950 sm:text-5xl xl:text-[3.5rem] dark:text-zinc-50">
             {locale.titlePrefix ?? "Common questions."}{" "}
-            <span className="text-emerald-600 dark:text-emerald-400">
+            <span className="text-emerald-700 dark:text-emerald-400">
               {locale.titleAccent ?? "Clear answers."}
             </span>
           </h2>

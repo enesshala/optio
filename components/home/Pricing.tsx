@@ -28,7 +28,7 @@ const Pricing = ({
 
       <div className="mx-auto flex w-[95%] max-w-6xl flex-col items-center">
         <div className="mb-12 flex max-w-2xl flex-col items-center gap-3 text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-600 dark:text-emerald-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700 dark:text-emerald-500">
             {locale.eyebrow ?? "Engagements"}
           </p>
           <h2 className="text-center text-white">
@@ -70,7 +70,7 @@ const Pricing = ({
 
                 <div className="mb-6 flex items-start justify-between gap-3">
                   <div>
-                    <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-600 dark:text-emerald-500">
+                    <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-500">
                       {popular
                         ? (locale.mostChosen ?? "Most chosen")
                         : `0${index + 1}`}
@@ -104,7 +104,7 @@ const Pricing = ({
                 <ul className="mb-8 flex flex-1 flex-col gap-3">
                   {tier.features?.map((feature) => (
                     <li key={feature} className="flex items-start gap-3">
-                      <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-emerald-500/15 text-emerald-600 dark:text-emerald-500">
+                      <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-500">
                         <Check className="h-3.5 w-3.5" strokeWidth={3} />
                       </span>
                       <span className="text-sm leading-snug text-zinc-700 dark:text-zinc-300">
@@ -119,8 +119,8 @@ const Pricing = ({
                   className={cn(
                     "inline-flex w-full items-center justify-center rounded-xl px-4 py-3 text-sm font-semibold text-white transition-all duration-300",
                     popular
-                      ? "bg-emerald-600 hover:bg-emerald-500 shadow-[0_10px_30px_-12px_rgba(5,150,105,0.55)] dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:shadow-[0_10px_30px_-12px_rgba(16,185,129,0.8)]"
-                      : "bg-emerald-600 hover:bg-emerald-500"
+                      ? "bg-emerald-700 hover:bg-emerald-500 shadow-[0_10px_30px_-12px_rgba(5,150,105,0.55)] dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:shadow-[0_10px_30px_-12px_rgba(16,185,129,0.8)]"
+                      : "bg-emerald-700 hover:bg-emerald-500"
                   )}
                 >
                   {tier.buttonText}

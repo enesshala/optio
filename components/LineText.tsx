@@ -6,7 +6,7 @@ type LineTextProps = {
 
 export const LineText = ({ children }: LineTextProps) => {
   return (
-    <span className="relative whitespace-nowrap text-emerald-600 dark:text-emerald-400">
+    <span className="relative whitespace-nowrap text-emerald-700 dark:text-emerald-400">
       <svg
         aria-hidden="true"
         viewBox="0 0 418 42"

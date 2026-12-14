@@ -7,7 +7,7 @@ const CTAButton = ({ locale }: { locale: any }) => {
     <Button
       asChild
       variant="default"
-      className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white"
+      className="flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white"
     >
       <Link
         href="https://www.instagram.com/optio.digital/"

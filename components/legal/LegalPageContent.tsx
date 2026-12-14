@@ -26,7 +26,7 @@ export function LegalPageContent({ kind, locale }: LegalPageContentProps) {
       <div className="mb-8 flex flex-col gap-3">
         <Link
           href={homeHref}
-          className="text-sm font-medium text-emerald-600 hover:text-emerald-700 dark:text-emerald-400"
+          className="text-sm font-medium text-emerald-700 hover:text-emerald-800 dark:text-emerald-400"
         >
           ← {labels.backHome}
         </Link>
@@ -42,7 +42,7 @@ export function LegalPageContent({ kind, locale }: LegalPageContentProps) {
         <p className="text-sm">
           <Link
             href={legalPath(lang, otherKind)}
-            className="font-medium text-emerald-600 underline underline-offset-4 hover:text-emerald-700 dark:text-emerald-400"
+            className="font-medium text-emerald-700 underline underline-offset-4 hover:text-emerald-800 dark:text-emerald-400"
           >
             {otherLabel}
           </Link>

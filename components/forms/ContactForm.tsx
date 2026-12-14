@@ -288,7 +288,7 @@ function ContactFormInner({
         <Button
           type="submit"
           disabled={disabled}
-          className="w-full bg-emerald-600 hover:bg-emerald-700 text-white sm:w-auto sm:self-start"
+          className="w-full bg-emerald-700 hover:bg-emerald-800 text-white sm:w-auto sm:self-start"
         >
           {isSubmitting ? (
             <>

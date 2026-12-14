@@ -97,6 +97,11 @@ const CountrySelect = ({
           variant="outline"
           className="flex h-11 gap-1 rounded-e-none rounded-s-xl border-r-0 px-3 focus:z-10"
           disabled={disabled}
+          aria-label={
+            selectedCountry
+              ? `Country code: ${selectedCountry}`
+              : "Select country code"
+          }
         >
           <FlagComponent
             country={selectedCountry}

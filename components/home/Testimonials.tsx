@@ -35,7 +35,7 @@ const Testimonials = ({ id, locale }: { id: string; locale: any }) => {
           </span>
           <h2 className="mt-6 max-w-2xl text-[2.25rem] font-medium leading-[1.05] tracking-[-0.04em] text-balance text-zinc-950 sm:text-5xl lg:text-[3.5rem] dark:text-zinc-50">
             {locale.titlePrefix ?? `${count} reviews.`}{" "}
-            <span className="text-emerald-600 dark:text-emerald-400">
+            <span className="text-emerald-700 dark:text-emerald-400">
               {locale.titleAccent ?? "All five stars."}
             </span>
           </h2>
@@ -63,7 +63,7 @@ const Testimonials = ({ id, locale }: { id: string; locale: any }) => {
                 aria-hidden
                 className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/80 to-transparent"
               />
-              <span className="relative grid size-12 place-items-center overflow-hidden rounded-xl bg-gradient-to-b from-emerald-50 to-emerald-100/80 text-emerald-600 shadow-[inset_0_1px_0_white,0_0_0_1px_rgb(16_185_129/0.12),0_8px_16px_-8px_rgb(16_185_129/0.55)] dark:from-emerald-500/20 dark:to-emerald-950/60 dark:text-emerald-300 dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.08),0_0_0_1px_rgb(16_185_129/0.25)]">
+              <span className="relative grid size-12 place-items-center overflow-hidden rounded-xl bg-gradient-to-b from-emerald-50 to-emerald-100/80 text-emerald-700 shadow-[inset_0_1px_0_white,0_0_0_1px_rgb(16_185_129/0.12),0_8px_16px_-8px_rgb(16_185_129/0.55)] dark:from-emerald-500/20 dark:to-emerald-950/60 dark:text-emerald-300 dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.08),0_0_0_1px_rgb(16_185_129/0.25)]">
                 <motion.span
                   animate={
                     reduceMotion
